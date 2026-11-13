@@ -4,6 +4,7 @@
 <use name="DataFormats/Portable"/>
 <use name="DataFormats/SoATemplate"/>
 <use name="HeterogeneousCore/AlpakaInterface"/>
+<use name="eigen"/>
 <flags ALPAKA_BACKENDS="!serial"/>
 <export>
   <lib name="1"/>
