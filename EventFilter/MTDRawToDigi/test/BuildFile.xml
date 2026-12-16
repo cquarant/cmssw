@@ -45,7 +45,6 @@
 <test name="testBTLDigiRawClosureROCm" command="testBTLDigiRawClosure.sh rocm">
   <use name="rocm"/>
 </test>
-<library name="BTLTDCCalibrationTest" file="BTLTDCCalibrationTest.cc">
 <!-- <library name="BTLTDCCalibsTest" file="BTLTDCCalibsTest.cc">
   <use name="FWCore/Framework"/>
   <use name="Geometry/Records"/>
